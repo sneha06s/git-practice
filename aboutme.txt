@@ -1,0 +1,2 @@
+Hai,i am sneha. i am learning git and GitHub.
+This is my first repository.
